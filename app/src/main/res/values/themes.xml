@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme using MaterialComponents -->
+    <style name="Theme.GMIProspectApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand colors -->
+        <item name="colorPrimary">@color/primary_navy</item>
+        <item name="colorPrimaryVariant">@color/primary_navy_dark</item>
+        <item name="colorOnPrimary">@color/text_white</item>
+        
+        <!-- Secondary / Accent brand colors -->
+        <item name="colorSecondary">@color/german_gold</item>
+        <item name="colorSecondaryVariant">@color/german_gold_dark</item>
+        <item name="colorOnSecondary">@color/primary_navy_dark</item>
+        
+        <!-- Status bar and system background -->
+        <item name="android:statusBarColor">@color/primary_navy_dark</item>
+        <item name="android:windowBackground">@color/bg_light</item>
+        <item name="android:navigationBarColor">@color/primary_navy_dark</item>
+    </style>
+</resources>

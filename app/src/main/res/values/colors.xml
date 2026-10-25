@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- GMI Primary Brand Colors (German-Malaysian Institute) -->
+    <color name="primary_navy">#0D2240</color>
+    <color name="primary_navy_dark">#081528</color>
+    <color name="primary_blue">#1B3B6F</color>
+    <color name="primary_blue_light">#2E5A88</color>
+
+    <!-- German Accent Colors -->
+    <color name="german_gold">#E5A823</color>
+    <color name="german_gold_light">#FEF3C7</color>
+    <color name="german_gold_dark">#B45309</color>
+    <color name="german_red">#D90429</color>
+    <color name="german_red_light">#FEE2E2</color>
+
+    <!-- UI Backgrounds and Surfaces -->
+    <color name="bg_light">#F8FAFC</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="card_stroke">#E2E8F0</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_muted">#94A3B8</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- Status & Evaluation Colors -->
+    <color name="status_eligible_bg">#ECFDF5</color>
+    <color name="status_eligible_text">#047857</color>
+    <color name="status_eligible_border">#10B981</color>
+
+    <color name="status_conditional_bg">#FFFBEB</color>
+    <color name="status_conditional_text">#B45309</color>
+    <color name="status_conditional_border">#F59E0B</color>
+
+    <color name="status_ineligible_bg">#FEF2F2</color>
+    <color name="status_ineligible_text">#B91C1C</color>
+    <color name="status_ineligible_border">#EF4444</color>
+
+    <!-- Ripple & Divider -->
+    <color name="ripple_color">#1F0D2240</color>
+    <color name="divider_color">#CBD5E1</color>
+</resources>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GMI Prospect App</string>
+    <string name="institute_name">German-Malaysian Institute</string>
+    <string name="app_subtitle">Premier Gateway to German Technology &amp; Engineering Education</string>
+    <string name="dashboard_welcome">Welcome to GMI Prospect Hub</string>
+    <string name="dashboard_desc">Explore cutting-edge German dual-training programmes, verify your SPM eligibility in real time, and fast-track your university admission.</string>
+
+    <!-- Navigation Hub Labels -->
+    <string name="nav_courses_title">Explore Programmes</string>
+    <string name="nav_courses_desc">Discover our world-class Diploma, GAPP, and GLPP preparatory pathways.</string>
+
+    <string name="nav_eligibility_title">SPM Eligibility Check</string>
+    <string name="nav_eligibility_desc">Input your SPM grades to dynamically calculate your course qualification and get matched instantly.</string>
+
+    <string name="nav_about_title">Contact &amp; About Us</string>
+    <string name="nav_about_desc">Learn about GMI\'s vision, objectives, campus location, and direct admissions support.</string>
+
+    <!-- Course Titles -->
+    <string name="course_diploma_title">Diploma Programmes</string>
+    <string name="course_diploma_sub">Engineering Technology &amp; Computing</string>
+
+    <string name="course_gapp_title">GAPP</string>
+    <string name="course_gapp_full">German A-Level Preparatory Program</string>
+    <string name="course_gapp_sub">Fast-track Pre-University Pathway to Germany</string>
+
+    <string name="course_glpp_title">GLPP</string>
+    <string name="course_glpp_full">German Language Preparatory Program</string>
+    <string name="course_glpp_sub">Intensive German Language &amp; Studienkolleg Foundation</string>
+
+    <!-- Admission & Actions -->
+    <string name="action_admission">Direct Admission</string>
+    <string name="action_apply_now">Apply for Admission</string>
+    <string name="action_check_eligibility">Check SPM Eligibility</string>
+    <string name="action_calculate">Evaluate My SPM Eligibility</string>
+    <string name="action_reset">Reset Form</string>
+    <string name="action_call_gmi">Call Admissions Hotline</string>
+    <string name="action_email_gmi">Email Inquiry</string>
+    <string name="action_visit_website">Visit Official GMI Website</string>
+    <string name="action_locate_maps">Campus Map (Kajang, Selangor)</string>
+
+    <!-- Contact Details -->
+    <string name="contact_address">German-Malaysian Institute (GMI)\nJalan Ilmiah, Taman Universiti,\n43000 Kajang, Selangor, Malaysia</string>
+    <string name="contact_phone">+60 3-8921 9191</string>
+    <string name="contact_email">prospect@gmi.edu.my</string>
+    <string name="contact_website_url">https://www.gmi.edu.my</string>
+    <string name="admission_portal_url">https://www.gmi.edu.my/online-application/</string>
+</resources>
