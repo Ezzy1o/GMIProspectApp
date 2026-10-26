@@ -35,15 +35,13 @@
                     android:orientation="horizontal">
 
                     <!-- Institute Monogram Badge -->
-                    <TextView
-                        android:layout_width="48dp"
-                        android:layout_height="48dp"
-                        android:background="@drawable/bg_badge_gold"
-                        android:gravity="center"
-                        android:text="GMI"
-                        android:textColor="@color/primary_navy_dark"
-                        android:textSize="18sp"
-                        android:textStyle="bold" />
+
+                    <ImageView
+                        android:id="@+id/imageView"
+                        android:layout_width="7dp"
+                        android:layout_height="67dp"
+                        android:layout_weight="1"
+                        app:srcCompat="@drawable/gmi_logo" />
 
                     <LinearLayout
                         android:layout_width="0dp"
@@ -60,13 +58,6 @@
                             android:textSize="11sp"
                             android:textStyle="bold" />
 
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="GMI Prospect App"
-                            android:textColor="@color/text_white"
-                            android:textSize="22sp"
-                            android:textStyle="bold" />
                     </LinearLayout>
                 </LinearLayout>
 
