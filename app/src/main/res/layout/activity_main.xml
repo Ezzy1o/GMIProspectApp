@@ -17,61 +17,58 @@
             android:layout_height="wrap_content"
             android:orientation="vertical">
 
-            <!-- Premium Gradient Hero Banner -->
+            <!-- 1. GMI Logo & Name Header (Side-by-Side on White Background) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#FFFFFF"
+                android:gravity="center_vertical|center_horizontal"
+                android:orientation="horizontal"
+                android:paddingStart="20dp"
+                android:paddingTop="18dp"
+                android:paddingEnd="20dp"
+                android:paddingBottom="18dp">
+
+                <ImageView
+                    android:id="@+id/imageView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="52dp"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    app:srcCompat="@drawable/gmi_logo" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:text="GERMAN-MALAYSIAN\nINSTITUTE"
+                    android:textColor="@color/primary_navy"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- 2. Blue Hero Banner -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:background="@drawable/bg_gradient_header"
                 android:orientation="vertical"
                 android:paddingStart="24dp"
-                android:paddingTop="36dp"
+                android:paddingTop="24dp"
                 android:paddingEnd="24dp"
-                android:paddingBottom="36dp">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:gravity="center_vertical"
-                    android:orientation="horizontal">
-
-                    <!-- Institute Monogram Badge -->
-
-                    <ImageView
-                        android:id="@+id/imageView"
-                        android:layout_width="7dp"
-                        android:layout_height="67dp"
-                        android:layout_weight="1"
-                        app:srcCompat="@drawable/gmi_logo" />
-
-                    <LinearLayout
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_marginStart="14dp"
-                        android:layout_weight="1"
-                        android:orientation="vertical">
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="GERMAN-MALAYSIAN INSTITUTE"
-                            android:textColor="@color/german_gold"
-                            android:textSize="11sp"
-                            android:textStyle="bold" />
-
-                    </LinearLayout>
-                </LinearLayout>
+                android:paddingBottom="24dp">
 
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="16dp"
+                    android:layout_marginTop="8dp"
                     android:lineSpacingExtra="3dp"
                     android:text="Premier Gateway to German Technology &amp; Dual-Vocational Engineering Education in Malaysia."
                     android:textColor="#E2E8F0"
                     android:textSize="13sp" />
             </LinearLayout>
 
-            <!-- Main Hub Content Area -->
+            <!-- 3. Modules Content Area -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
